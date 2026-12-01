@@ -468,7 +468,7 @@
         "text_nwt8TW": {
           "type": "text",
           "settings": {
-            "text": "<p>Why Choose Vellure?</p>",
+            "text": "<p>Made for Everyday Confidence</p>",
             "width": "100%",
             "max_width": "narrow",
             "alignment": "center",
@@ -495,7 +495,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>Vellure is made for people who want to dress well and feel confident, without complicated trends or hours spent searching for the right piece.<br/><br/>Each item is designed to be simple, elegant and versatile, helping you build a wardrobe that feels effortless and put-together.</p>",
+            "text": "<p>Loom is made for people who want to dress well and feel confident, without complicated trends or hours spent searching for the right piece.</p><p>Each item is designed to be simple, elegant and versatile, helping you build a wardrobe that feels effortless and put-together.</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "center",

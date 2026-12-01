@@ -655,7 +655,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Discover our curated collection of dresses, jackets and everyday essentials made with quality fabrics and thoughtful design.</p>",
+                "text": "<p>Discover the Loom collection of dresses, jackets and everyday essentials, made with quality fabrics and thoughtful design.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -711,6 +711,7 @@
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
+        "image_1": "shopify://shop_images/Gemini_Generated_Image_fkk640fkk640fkk6.webp",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": false,
@@ -747,7 +748,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2>Discover Our Premium Collection</h2>",
+            "text": "<h4>The Loom Experience</h4>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -1081,7 +1082,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>We're here to help! Our dedicated support team is ready to answer your questions and ensure you have the best shopping experience possible.</p>",
+                    "text": "<p>We're here to help! Our team is ready to answer your questions, from sizing to styling, and make sure you have the best shopping experience possible.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -1820,7 +1821,7 @@
           "type": "result-stat",
           "settings": {
             "percentage": 96,
-            "text": "<p>More than 10,000 loyal customers have already discovered Vellure and never looked back. Each piece is a unique addition to their wardrobe.</p>"
+            "text": "<p>More than 10,000 loyal customers have already discovered Loom and never looked back. Each piece is a unique addition to their wardrobe.</p>"
           },
           "blocks": {}
         },
@@ -1845,7 +1846,7 @@
         "heading_font_size_desktop": 40,
         "heading_font_size_mobile": 32,
         "heading_alignment": "center",
-        "subheading": "<p>Explore our collection of elegant and versatile pieces. From timeless staples to seasonal favorites, find the inspiration you need to dress with confidence, with quality fabrics and thoughtful design.</p>",
+        "subheading": "<p>Explore the Loom collection of elegant and versatile pieces. From timeless staples to seasonal favorites, find the inspiration you need to dress with confidence, with quality fabrics and thoughtful design.</p>",
         "subheading_font_size_desktop": 16,
         "subheading_font_size_mobile": 15,
         "stat_text_font_size_desktop": 15,
@@ -2010,7 +2011,7 @@
                   "name": "t:names.text",
                   "settings": {
                     "text": "<p>Each product page includes a detailed size chart. If you're between sizes, we recommend sizing up for a more relaxed fit.</p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",

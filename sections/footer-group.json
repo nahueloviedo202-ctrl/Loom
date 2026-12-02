@@ -16,7 +16,7 @@
       "name": "Shape divider",
       "settings": {
         "height": 80,
-        "shape_color": "#ba9259",
+        "shape_color": "#4E387E",
         "flip": false,
         "animate": true,
         "animation_speed": 1,
@@ -1029,7 +1029,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 20,
-        "background_color": "#ba9259",
+        "background_color": "#4E387E",
         "padding-block-start": 30,
         "padding-block-end": 30
       }

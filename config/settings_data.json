@@ -9,9 +9,9 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/logo_cdc51fae-441f-419a-b8b1-b05ec0c0e9dd.png",
+    "logo": "shopify://shop_images/high-resolution-minimalist-logo-minstar-3.jpg",
     "logo_height": 40,
-    "logo_height_mobile": 30,
+    "logo_height_mobile": 79,
     "page_text_color": "{{ settings.color_palette.foreground }}",
     "type_body_font": "lato_n4",
     "type_subheading_font": "inter_n5",

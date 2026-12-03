@@ -16,7 +16,7 @@
       "name": "Shape divider",
       "settings": {
         "height": 80,
-        "shape_color": "#4E387E",
+        "shape_color": "#4e387e",
         "flip": false,
         "animate": true,
         "animation_speed": 1,
@@ -138,7 +138,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>ECOMHAWKINS LLC</p>",
+                    "text": "<p>BRYNEMA DIGITAL LLC</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -439,7 +439,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>ECOMHAWKINS LLC is a Domestic Limited Liability Company registered in the United States.</p>",
+                    "text": "<p>BRYNEMA DIGITAL LLC is a Domestic Limited Liability Company registered in the United States.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -539,7 +539,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>4286 NISBET PL, MACON, GA,  31206-4859</p>",
+                    "text": "<p>W168N11351 Stone Way, Apt 5 ,Germantown, WI 53022 United States of America</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -767,7 +767,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Email: info@loomshop.com</p>",
+                    "text": "<p>Email: info@minstar.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -1029,7 +1029,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 20,
-        "background_color": "#4E387E",
+        "background_color": "#4e387e",
         "padding-block-start": 30,
         "padding-block-end": 30
       }

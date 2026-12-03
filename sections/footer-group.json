@@ -978,7 +978,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>© 2026 ECOMHAWKINS LLC |  | All rights reserved.</p>",
+                    "text": "<p>© 2026 BRYNEMA DIGITAL LLC | &nbsp;| All rights reserved.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",

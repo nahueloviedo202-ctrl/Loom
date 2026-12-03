@@ -238,7 +238,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>loomshop.com</p>",
+                    "text": "<p>minstar-shop.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -767,7 +767,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Email: info@minstar.com</p>",
+                    "text": "<p>Email: info@minstar-shop.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",

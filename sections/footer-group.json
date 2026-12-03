@@ -740,7 +740,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Phone: +1 762-320-5294</p>",
+                    "text": "<p><strong>Phone:</strong> +1 (762) 352-3525</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",

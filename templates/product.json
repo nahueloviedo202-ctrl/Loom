@@ -31,14 +31,6 @@
           },
           "blocks": {}
         },
-        "kiwi_size_chart_recommender_kiwi_sizing_8G9HAh": {
-          "type": "shopify://apps/kiwi-size-chart-recommender/blocks/kiwiSizing/b7369922-bf15-44ce-a121-a22a8fcbc4b0",
-          "settings": {
-            "fallbackToBlockPosition": false,
-            "waitForElementSelector": "",
-            "waitForElementDelay": 5
-          }
-        },
         "media-gallery": {
           "type": "_product-media-gallery",
           "static": true,
@@ -180,6 +172,14 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_6DMwR3": {
+                  "type": "custom-liquid",
+                  "name": "t:names.custom_liquid",
+                  "settings": {
+                    "custom_liquid": "<button type=\"button\" class=\"sg-trigger\" onclick=\"document.getElementById('sg-modal').showModal()\">\n  Size Guide\n</button>\n\n<dialog id=\"sg-modal\" class=\"sg-modal\" onclick=\"if(event.target===this)this.close()\">\n  <div class=\"sg-inner\">\n    <button type=\"button\" class=\"sg-close\" onclick=\"this.closest('dialog').close()\" aria-label=\"Close\">&times;</button>\n    <h3 class=\"sg-title\">Size Guide</h3>\n    <p class=\"sg-sub\">Find your perfect fit</p>\n\n    <div class=\"sg-toggle\">\n      <button type=\"button\" class=\"sg-unit is-active\" data-unit=\"cm\">CM</button>\n      <span>|</span>\n      <button type=\"button\" class=\"sg-unit\" data-unit=\"in\">INCHES</button>\n    </div>\n\n    <div class=\"sg-table-wrap\">\n      <table class=\"sg-table\">\n        <thead>\n          <tr><th>US Size</th><th>Bust</th><th>Waist</th></tr>\n        </thead>\n        <tbody>\n          <tr><td>S</td><td data-cm=\"86.4 – 88.9\" data-in=\"34 – 35\"></td><td data-cm=\"66 – 68.6\" data-in=\"26 – 27\"></td></tr>\n          <tr><td>M</td><td data-cm=\"91.4 – 94\" data-in=\"36 – 37\"></td><td data-cm=\"71.1 – 73.7\" data-in=\"28 – 29\"></td></tr>\n          <tr><td>L</td><td data-cm=\"96.5 – 102\" data-in=\"38 – 40\"></td><td data-cm=\"76.2 – 81.3\" data-in=\"30 – 32\"></td></tr>\n          <tr><td>XL / 1XL</td><td data-cm=\"104 – 109\" data-in=\"41 – 43\"></td><td data-cm=\"83.8 – 88.9\" data-in=\"33 – 35\"></td></tr>\n          <tr><td>XXL / 2XL</td><td data-cm=\"112 – 117\" data-in=\"44 – 46\"></td><td data-cm=\"91.4 – 96.5\" data-in=\"36 – 38\"></td></tr>\n          <tr><td>3XL</td><td data-cm=\"119 – 124\" data-in=\"47 – 49\"></td><td data-cm=\"99.1 – 107\" data-in=\"39 – 42\"></td></tr>\n          <tr><td>4XL</td><td data-cm=\"127 – 132\" data-in=\"50 – 52\"></td><td data-cm=\"109 – 117\" data-in=\"43 – 46\"></td></tr>\n        </tbody>\n      </table>\n    </div>\n\n    <div class=\"sg-how\">\n      <p><strong>How to measure</strong></p>\n      <p><strong>Bust:</strong> measure around the fullest part of your chest.</p>\n      <p><strong>Waist:</strong> measure around the narrowest part of your natural waistline.</p>\n      <p>If you're between sizes, we recommend sizing up for a more relaxed fit.</p>\n    </div>\n  </div>\n</dialog>\n\n<style>\n  .sg-trigger { background:none; border:none; padding:0; font:inherit; color:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }\n  .sg-modal { border:none; padding:0; border-radius:16px; width:min(640px, 94vw); max-height:90vh; overflow:auto; background:#fff; }\n  .sg-modal::backdrop { background:rgba(30,25,50,.55); }\n  .sg-inner { position:relative; padding:32px 28px 28px; }\n  .sg-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:30px; line-height:1; cursor:pointer; color:#1c1c1c; }\n  .sg-title { margin:0; text-align:center; font-size:28px; }\n  .sg-sub { margin:4px 0 18px; text-align:center; color:#6b6670; font-size:14px; }\n  .sg-toggle { display:flex; justify-content:center; align-items:center; gap:10px; margin-bottom:16px; color:#b9b3c9; font-size:14px; }\n  .sg-unit { background:none; border:none; padding:0; font:inherit; letter-spacing:.05em; color:#9a93ad; cursor:pointer; }\n  .sg-unit.is-active { color:#4a3b78; font-weight:700; }\n  .sg-table-wrap { overflow-x:auto; border-radius:12px; border:1px solid #d6d0e6; }\n  .sg-table { width:100%; border-collapse:collapse; text-align:center; font-size:15px; }\n  .sg-table th { background:#4a3b78; color:#fff; padding:14px 10px; font-weight:700; }\n  .sg-table td { padding:12px 10px; border-top:1px solid #e6e1f0; }\n  .sg-table tbody tr:nth-child(even) td { background:#f0edf7; }\n  .sg-table td:first-child { font-weight:700; }\n  .sg-how { margin-top:20px; text-align:center; font-size:14px; color:#5f5a66; }\n  .sg-how p { margin:4px 0; }\n  .sg-how p:first-child { color:#4a3b78; margin-bottom:8px; }\n</style>\n\n<script>\n  (function () {\n    var modal = document.getElementById('sg-modal');\n    if (!modal) return;\n    function setUnit(unit) {\n      modal.querySelectorAll('td[data-cm]').forEach(function (td) { td.textContent = td.dataset[unit]; });\n      modal.querySelectorAll('.sg-unit').forEach(function (b) { b.classList.toggle('is-active', b.dataset.unit === unit); });\n    }\n    modal.querySelectorAll('.sg-unit').forEach(function (b) {\n      b.addEventListener('click', function () { setUnit(b.dataset.unit); });\n    });\n    setUnit('cm');\n  })();\n</script>"
+                  },
+                  "blocks": {}
+                },
                 "price_tVjtKg": {
                   "type": "price",
                   "settings": {
@@ -209,6 +209,7 @@
               "block_order": [
                 "text_xrnftG",
                 "rating_stars_7wXHN7",
+                "custom_liquid_6DMwR3",
                 "price_tVjtKg"
               ]
             },
@@ -333,8 +334,7 @@
         }
       },
       "block_order": [
-        "disclosures_g9mWze",
-        "kiwi_size_chart_recommender_kiwi_sizing_8G9HAh"
+        "disclosures_g9mWze"
       ],
       "settings": {
         "content_width": "content-center-aligned",

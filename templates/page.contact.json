@@ -43,7 +43,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>Business Name:</strong> BRYNEMA DIGITAL LLC</p><p><strong>Billing Descriptor:&nbsp;</strong>minstar-shop.com</p><p><strong>Address:</strong><br/>W168N11351 Stone Way, Apt 5 ,Germantown, WI 53022 United States of America</p><p><strong>Email:</strong> <a href=\"mailto:info@vellureshop.com\" target=\"_blank\" title=\"mailto:info@vellureshop.com\">info@minstar-shop.com</a><br/><strong>Phone:</strong> +1 (762) 352-3525</p>",
+            "text": "<p><strong>Business Name:</strong> BRYNEMA DIGITAL LLC</p><p><strong>Billing Descriptor:&nbsp;</strong>minstar-shop.com</p><p><strong>Address:</strong><br/>W168N11351 Stone Way, Apt 5 ,Germantown, WI 53022 United States of America</p><p><strong>Email:</strong> info@minstar-shop.com<br/><strong>Phone:</strong> +1 (762) 352-3525</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
